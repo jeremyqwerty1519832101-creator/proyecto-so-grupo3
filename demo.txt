@@ -1,0 +1,20 @@
+ayuda
+info
+crear notas.txt 700
+crear notas.txt 10
+crear vacio.txt 0
+crear -5.txt -3
+crear enorme.bin 99999999
+crear malo abc
+escribir notas.txt 500 Hola desde el bloque uno y dos
+leer notas.txt 500 30
+leer notas.txt 699 5
+leer fantasma 0 5
+listar
+info
+borrar notas.txt
+borrar notas.txt
+comandoraro
+crear
+info
+salir

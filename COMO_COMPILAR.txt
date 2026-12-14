@@ -1,0 +1,24 @@
+PERSONA C - COMO COMPILAR Y CORRER (sin make, solo gcc)
+
+Abrir la terminal dentro de la carpeta del proyecto y escribir:
+
+  Menu de comandos:
+    gcc -std=c11 -Wall -Wextra -pedantic main.c disk.c fs.c -o main
+    .\main.exe            (en Windows)   |   ./main   (Linux / WSL)
+
+  Pruebas (disco + sistema de archivos):
+    gcc -std=c11 -Wall -Wextra -pedantic tests.c disk.c fs.c -o tests
+    .\tests.exe
+
+  Benchmark:
+    gcc -std=c11 -O2 -Wall -Wextra -pedantic bench.c disk.c fs.c -o bench
+    .\bench.exe
+
+  Demo automatica del menu (usa el archivo demo.txt):
+    .\main.exe < demo.txt        (en PowerShell: Get-Content demo.txt | .\main.exe)
+
+  Valgrind (solo Linux o WSL):
+    valgrind --leak-check=full ./tests
+
+NOTA: test_disk.c, bench_adrian.c y test_fs.c son de las partes A y B.
+Cada uno tiene su propio main(), por eso NO se compilan junto con los de C.
